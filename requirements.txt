@@ -1,5 +1,5 @@
 
-transformers
+transformers<5
 torch
 sentence-transformers
 chromadb

@@ -10,12 +10,10 @@ venv313/
 .venv/
 
 # Generated databases and embeddings
-src/chroma_db/
 src/embeddings_output/
 src/processed/
 
 # Generated lecture data
-src/chunks.json
 src/extracted_pages.json
 
 # Original lecture files

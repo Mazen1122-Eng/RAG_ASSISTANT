@@ -80,8 +80,10 @@ python src/rag_assistant.py
 
 ## Notes
 
-Lecture PDFs, generated chunks, embeddings, ChromaDB files,
-and virtual environments are not included in this repository.
+Original lecture PDFs, virtual environments, and redundant generated artifacts
+are not included in this repository. The app requires `src/chunks.json` and
+`src/chroma_db/`; keep the GitHub repository private because the chunks contain
+extracted lecture text.
 
 The embedding and generation models are downloaded
 when required.

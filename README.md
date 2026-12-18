@@ -19,8 +19,9 @@ using a language model.
 - Keyword search using BM25
 - Hybrid retrieval using Reciprocal Rank Fusion (RRF)
 - Top-K document ranking
-- Answer generation using Google FLAN-T5 Large
+- Answer generation using Google FLAN-T5 Base
 - Source and page reference display
+- Arabic web interface for asking questions and viewing sources
 
 ## Technologies
 
@@ -48,13 +49,30 @@ git clone https://github.com/USERNAME/RAG_Lecture_Assistant.git
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 Add the lecture PDF files locally and run the document
 processing and indexing scripts before starting the assistant.
 
 ## Run
+
+On Windows, double-click `run_app.bat` to open the web interface in your browser.
+The launcher reuses an already-running server or waits for a new one to become
+ready before opening the page. Closing the browser does not stop the server;
+run the launcher again to reopen the interface. After restarting Windows,
+double-click the launcher to start the server again.
+To start it automatically when you sign in to Windows, place a shortcut to
+`run_app.bat` in your Windows Startup folder (open it with `Win+R`, then enter
+`shell:startup`).
+Alternatively, run:
+
+```bash
+python -m streamlit run src/app.py
+```
+
+The first search loads the embedding and answer-generation models; the first
+model download may take a while. The console version is still available with:
 
 ```bash
 python src/rag_assistant.py

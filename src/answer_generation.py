@@ -6,7 +6,7 @@ from transformers import pipeline
 # 1. CONFIGURATION
 # ==========================================
 
-MODEL_NAME = "google/flan-t5-large"
+MODEL_NAME = "google/flan-t5-base"
 
 MAX_NEW_TOKENS = 120
 MAX_INPUT_TOKENS = 512
@@ -143,7 +143,7 @@ def generate_answer(question, retrieved_chunks):
     output = model.generate(
         **inputs,
         max_new_tokens=MAX_NEW_TOKENS,
-        num_beams=4,
+        num_beams=2,
         do_sample=False,
         repetition_penalty=1.2,
         no_repeat_ngram_size=3,

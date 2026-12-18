@@ -6,3 +6,4 @@ chromadb
 numpy
 rank-bm25
 PyMuPDF
+streamlit
